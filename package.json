@@ -22,7 +22,7 @@
     "hardware",
     "robotics"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "serialport": "^12.0.0",
     "@tensorflow/tfjs-node": "^4.20.0",
